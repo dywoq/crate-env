@@ -94,7 +94,7 @@ impl Default for Information {
 /// # Example
 ///
 /// ```
-/// use crate_env::{crate_capture_information, Information};
+/// use crate_env::{crate_capture_information, Information, Package, Version};
 /// let information = crate_capture_information!();
 /// println!("Package name: {}, Crate name: {}", information.package.name.unwrap(), information.crate_name.unwrap());
 /// ```
